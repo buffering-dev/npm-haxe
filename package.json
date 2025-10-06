@@ -36,7 +36,8 @@
   ],
   "cpu": [
     "x64",
-    "ia32"
+    "ia32",
+    "arm64"
   ],
   "engines" : { "node" : ">=8.0.0" },
   "dependencies": {
@@ -45,8 +46,8 @@
     "fs-extra": "8.1.0"
   },
   "haxeDependencies": {
-    "haxe": "3.4.7",
-    "haxelib": "3.3.0",
-    "neko": "2.2.0"
+    "haxe": "4.3.7",
+    "haxelib": "4.2.0",
+    "neko": "2.4.1"
   }
 }
